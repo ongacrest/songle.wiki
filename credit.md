@@ -1,5 +1,7 @@
 # クレジット
 
+<div align="center">日本語 - <a href="http://songle.jp/">Songle</a> - Songleとは - 使い方 - よくある質問と答え（FAQ） - クレジット - 開発履歴 </div>
+
 ## Songleプロジェクト
 [[Songle|http://songle.jp]]は、国立研究開発法人 産業技術総合研究所(産総研, AIST) Songleプロジェクトにおける研究成果として公開するものです。本研究は、JST CRESTの支援を受けています。
 
