@@ -37,4 +37,4 @@ We're planning to develop a mechanism that lets Songle learn from corrections ma
 
 - 2012-02-02: Launch the beta version of Songle
 
-- [[EN_History]]
+- [[History|https://github.com/ongacrest/songle/wiki/EN_History]]
