@@ -1,5 +1,7 @@
 # よくある質問と答え（FAQ）
 
+<div align="center">日本語 - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Songleとは</a> - <a href="https://github.com/ongacrest/songle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/songle/wiki/FAQ">よくある質問と答え（FAQ）</a> - <a href="https://github.com/ongacrest/songle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/songle/wiki/History">開発履歴</a></div>
+
 ## Q.Songleとは何ですか？
 
 A.Songleは、**音楽をより深く理解しながら、能動的に音楽を鑑賞することができるサービス**です。詳しくは、[[「Songleとは」|http://songle.jp/info/]]及び[[プレスリリース|http://www.aist.go.jp/aist_j/press_release/pr2012/pr20120829/pr20120829.html]]をご覧ください。
