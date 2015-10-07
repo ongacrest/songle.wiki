@@ -4,10 +4,9 @@
 
 Songle is a web service for active music listening that facilitates a deeper understanding of music and enriches your music listening experience. You can just [[try it|http://songle.jp]]!
 
-{{center
-{{style_span("font-size:150%;", [[Songle Demonstration Video (YouTube)|http://www.youtube.com/watch?v=-nAYOXt40xo]])}}
-(before the new Songle release on August 29, 2012)
-}}
+<div align="center">
+[[Songle Demonstration Video (YouTube)|http://www.youtube.com/watch?v=-nAYOXt40xo]]
+(before the new Songle release on August 29, 2012)</div>
 
 ## Revolutionary music listening experiences helped by music-understanding technologies
 
@@ -39,6 +38,3 @@ We're planning to develop a mechanism that lets Songle learn from corrections ma
 - 2012-02-02: Launch the beta version of Songle
 
 - [[EN_History]]
-{{right
-{{counter}}
-}}
