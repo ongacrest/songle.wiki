@@ -21,7 +21,7 @@ Besides the usual play and stop buttons, Songle music player is equipped with bu
 The player mainly consists of the '''Song Outline''' at the top and the '''Detailed View''' in the lower part.
 You can enjoy listening to music with the aid of visualization of various information.
 
-|Shortcut Keys|Description|
+|Press This|To do this|
 |:-:|:-:|
 |Space|Start/stop song playback|
 |↓ and ↑|Jump to a previous/next chorus section|
@@ -41,7 +41,7 @@ This pane displays the section of the song selected via the range slider in the 
 
 If you find any estimation errors, you can add annotations to correct them easily.  Editors for four types of music scene descriptions ('''Beat Edit''', '''Chord Edit''', '''Melody Edit''', and '''Chorus Edit''') can be switched between by clicking the tabs displayed at the bottom of the player. The following command can be commonly used in all the editors.
 
-|Shortcut Keys|Description|
+|Press This|To do this|
 |:-:|:-:|
 |[Ctrl]+[Z]|Undo operation|
 |[Ctrl]+[Y]|Redo operation|
@@ -54,7 +54,7 @@ In this mode, metronome sounds are generated at beat positions in synchronizatio
 
 The larger triangles represent beats at the beginning of a musical measure. If you select such a beat, a number above the triangle indicates the number of beats in the measure. You can circulate the number from 1 to 12 by clicking it repeatedly. 
 
-|Shortcut Keys|Description|
+|Press This|To do this|
 |:-:|:-:|
 |Shift + click|Insert a new beat|
 |← and →|Select a beat|
@@ -69,7 +69,7 @@ The larger triangles represent beats at the beginning of a musical measure. If y
 
 Alternatively, in the '''tapping mode''', you can directly input beat positions by tapping the [1] and [2] keys rhythmically in synchronization with the playback of the song. You are then recommended to use the smoothing function.
 
-|Shortcut Keys|Description|
+|Press This|To do this|
 |:-:|:-:|
 |[1]|Input the first beat position (bar line)|
 |[2]|Input a beat position other than the first beat|
@@ -78,7 +78,7 @@ Alternatively, in the '''tapping mode''', you can directly input beat positions 
 
 In this mode, synthesized chord sounds are generated in synchronization with the playback of a target song. You can intuitively correct chord names and boundaries by using the mouse: when you click on a chord symbol, you can choose the chord from a list of the most probable alternatives, or you can click Other to insert a different chord label.
 
-|Shortcut Keys|Description|
+|Press This|To do this|
 |:-:|:-:|
 |[Shift]+click on a chord boundary|Delete the chord beginning at the boundary|
 |[Shift]+click on a chord|Create a new chord at the position you clicked on|
