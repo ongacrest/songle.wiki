@@ -54,6 +54,3 @@ Songleには'''音楽理解技術'''が備わっており、Aメロ・Bメロ・
 -- Webサーバの高速化と機能拡張
 -- 楽曲URLのパーマリンク化（原曲のURLから自動生成可能）
 -- [[ピアプロと試験的に連携を開始|http://blog.piapro.jp/2012/02/songle.html]]
-
-<div align="center"><a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Japanese</a> - English</div>
-<div align="center">(C)2011-2015 AIST Songle Project</div>
