@@ -171,3 +171,6 @@ Songleの動作環境は、下記の通りです。
 - Flashプラグイン 11以降
 
 軽快な動作のためには、Chromeの使用を推奨します。最近のChromeに最初から搭載されているFlashプラグインにはバグがあり、動画と合成音の同期再生に問題が生じます。対処方法は[[こちら|http://w.livedoor.jp/niconamanushi/d/GoogleChrome%A4%CE%C9%D4%B6%F1%B9%E7%CE%E3]]をご参照ください。
+
+<div align="center"><a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Japanese</a> - English</div>
+<div align="center">(C)2011-2015 AIST Songle Project</div>
