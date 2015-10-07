@@ -1,5 +1,8 @@
 # What is Songle?
 
+<div align="center">English - Songle - <a href="https://github.com/ongacrest/songle/wiki/EN">What is Songle?</a> - How to use - <a href="https://github.com/ongacrest/songle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/songle/wiki/EN_History">History</div>
+<div align="center">日本語 - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Songleとは</a> - <a href="https://github.com/ongacrest/songle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/songle/wiki/FAQ">よくある質問と答え（FAQ）</a> - <a href="https://github.com/ongacrest/songle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/songle/wiki/History">開発履歴</a></div>
+
 ## Songle
 
 Songle is a web service for active music listening that facilitates a deeper understanding of music and enriches your music listening experience. You can just [[try it|http://songle.jp]]!
