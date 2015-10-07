@@ -40,9 +40,12 @@ This pane displays the section of the song selected via the range slider in the 
 * Correction of estimation errors
 
 If you find any estimation errors, you can add annotations to correct them easily.  Editors for four types of music scene descriptions ('''Beat Edit''', '''Chord Edit''', '''Melody Edit''', and '''Chorus Edit''') can be switched between by clicking the tabs displayed at the bottom of the player. The following command can be commonly used in all the editors.
-:[Ctrl]+[Z] (undo)   :Undo operation
-:[Ctrl]+[Y] (redo)   :Redo operation
-:[Ctrl]+[S] (save)   :Save current annotations
+
+|Shortcut Keys|Description|
+|:-:|:-:|
+|[Ctrl]+[Z]|Undo operation|
+|[Ctrl]+[Y]|Redo operation|
+|[Ctrl]+[S]|Save current annotations|
 Click '''Key Help''' (right under the title of a song) for more information.
 
 ** Beat Edit
@@ -51,29 +54,35 @@ In this mode, metronome sounds are generated at beat positions in synchronizatio
 
 The larger triangles represent beats at the beginning of a musical measure. If you select such a beat, a number above the triangle indicates the number of beats in the measure. You can circulate the number from 1 to 12 by clicking it repeatedly. 
 
-:[Shift]+click                  :Insert a new beat
-:[←] and [→]                  :Select a beat
-:[DELETE] or [BACKSPACE]        :Delete a selected beat
-:[Shift]+[←] and [Shift]+[→]  :Move a selected beat to the left/right
-:[↑] and [↓]                  :Specify a selected beat as the first beat (bar line), or change the number of beats per measure
-:[C] (centering)                :Move a selected beat to the middle of the adjacent beats
-:[E] (extrapolation)            :Extrapolate a new beat at the right of a selected beat
-:[S] (smoothing)                :Execute smoothing for beat positions displayed in the pane
-:[H] (Half-beat shift)          :Execute half-beat shift for beat positions displayed in the pane
-:[B] (bar)                      :Play back a measure in which the playback position exists
+|Shortcut Keys|Description|
+|:-:|:-:|
+|Shift + click|Insert a new beat|
+|← and →|Select a beat|
+|DELETE or BACKSPACE|Delete a selected beat|
+|[Shift]+[←] and [Shift]+[→]|Move a selected beat to the left/right|
+|[↑] and [↓]|Specify a selected beat as the first beat (bar line), or change the number of beats per measure|
+|[C]|Centering(Move a selected beat to the middle of the adjacent beats)|
+|[E]|Extrapolation(Extrapolate a new beat at the right of a selected beat)|
+|[S]|Smoothing(Execute smoothing for beat positions displayed in the pane)|
+|[H]|Half-beat shift(Execute half-beat shift for beat positions displayed in the pane)|
+|[B]|Bar(Play back a measure in which the playback position exists)|
 
 Alternatively, in the '''tapping mode''', you can directly input beat positions by tapping the [1] and [2] keys rhythmically in synchronization with the playback of the song. You are then recommended to use the smoothing function.
 
-:[1] :Input the first beat position (bar line)
-:[2] :Input a beat position other than the first beat
+|Shortcut Keys|Description|
+|:-:|:-:|
+|[1]|Input the first beat position (bar line)|
+|[2]|Input a beat position other than the first beat|
 
 ** Chord Edit
 
 In this mode, synthesized chord sounds are generated in synchronization with the playback of a target song. You can intuitively correct chord names and boundaries by using the mouse: when you click on a chord symbol, you can choose the chord from a list of the most probable alternatives, or you can click Other to insert a different chord label.
 
-:[Shift]+click on a chord boundary    :Delete the chord beginning at the boundary
-:[Shift]+click on a chord             :Create a new chord at the position you clicked on
-:click+drag a chord boundary          :Move the chord boundary
+|Shortcut Keys|Description|
+|:-:|:-:|
+|[Shift]+click on a chord boundary|Delete the chord beginning at the boundary|
+|[Shift]+click on a chord|Create a new chord at the position you clicked on|
+|click+drag a chord boundary|Move the chord boundary|
 
 ** Melody Edit
 
