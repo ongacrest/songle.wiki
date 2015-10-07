@@ -1,6 +1,6 @@
 # Credit
 
-<div align="center">English - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/EN">What is Songle?</a> - How to use - <a href="https://github.com/ongacrest/songle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/songle/wiki/EN_History">History</div>
+<div align="center">English - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/EN">What is Songle?</a> - <a href="https://github.com/ongacrest/songle/wiki/EN_Help">How to use</a> - <a href="https://github.com/ongacrest/songle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/songle/wiki/EN_History">History</div>
 <div align="center">日本語 - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Songleとは</a> - <a href="https://github.com/ongacrest/songle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/songle/wiki/FAQ">よくある質問と答え（FAQ）</a> - <a href="https://github.com/ongacrest/songle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/songle/wiki/History">開発履歴</a></div>
 
 
