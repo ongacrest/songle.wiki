@@ -1,5 +1,8 @@
 # History
 
+<div align="center">English - Songle - What is Songle? - How to use - <a href="https://github.com/ongacrest/songle/wiki/EN_Credit">Credit</a> - <a href="https://github.com/ongacrest/songle/wiki/EN_History">History</div>
+<div align="center">日本語 - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Songleとは</a> - <a href="https://github.com/ongacrest/songle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/songle/wiki/FAQ">よくある質問と答え（FAQ）</a> - <a href="https://github.com/ongacrest/songle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/songle/wiki/History">開発履歴</a></div>
+
 ##### 2012/10/03
 - Editor mode: Support a key hold of zooming buttons
 
