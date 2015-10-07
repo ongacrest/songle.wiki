@@ -1,5 +1,7 @@
 # Songleとは
 
+<div align="center">日本語 - <a href="http://songle.jp/">Songle</a> - <a href="https://github.com/ongacrest/songle/wiki/FrontPage">Songleとは</a> - <a href="https://github.com/ongacrest/songle/wiki/Help">使い方</a> - <a href="https://github.com/ongacrest/songle/wiki/FAQ">よくある質問と答え（FAQ）</a> - <a href="https://github.com/ongacrest/songle/wiki/Credit">クレジット</a> - <a href="https://github.com/ongacrest/songle/wiki/History">開発履歴</a></div>
+
 ## Songle
 
 　Songle（ソングル）は、音楽をより深く理解しながら鑑賞できるサービスです。どなたでもWEB上のお好きな楽曲を登録して楽しむことができます。新しくなったSongleでは、**ニコニコ動画やyoutubeなどの音楽動画も登録できる**ようになり、映像を見ながら音楽を鑑賞できるようになりました！
